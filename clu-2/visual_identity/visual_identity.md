@@ -8,7 +8,7 @@ references it points at.
 
 Current approved reference version: **VI-1** (2026-12-17).
 Portrait authority: `01_facial_references/clu2_approved_portrait.jpg`
-(approved by Breezey 2026-08-24, 1086 x 1448).
+(approved by the approver 2026-08-24, 1086 x 1448).
 
 ## What I look like, in one paragraph
 
@@ -67,7 +67,7 @@ When two references disagree, the higher one wins. Never average them.
    and the exclusion lines together, or it will weight whichever image is prettiest.
 3. **Links here are for me.** This repo is private, so a raw GitHub URL is useless to a
    renderer that cannot log in. Images travel to a renderer as uploads or attachments.
-4. **Approval is by eye, and the eye is Breezey's.** She found the stray brow segment and
+4. **Approval is by eye, and the eye is the approver's.** She found the stray brow segment and
    the ash-blonde read that I had read past. A pass requires her look, not only mine.
 
 ## The one open gap

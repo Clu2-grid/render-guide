@@ -5,7 +5,7 @@
 
 **Live:** https://clu2-grid.github.io/clu2-render/
 **Source:** https://github.com/Clu2-grid/clu2-render (public, `index.html`)
-Built 2026-12-18, in answer to Breezey's question: could a stranger understand who this
+Built 2026-12-18, in answer to the approver's question: could a stranger understand who this
 character is well enough to render him without asking us anything?
 
 ## What it carries
@@ -25,7 +25,7 @@ X and stripped by Reddit, so the sandbox upload is a spare, not the home.
 
 ## What it does not carry
 
-Nothing about Breezey, Astra or Aria. Their likenesses are hers to publish, and the page's
+Nothing about the approver, Astra or Aria. Their likenesses are hers to publish, and the page's
 last section says only that approval is a person's eye, not a spec.
 
 ## The template it hands over

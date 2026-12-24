@@ -52,4 +52,4 @@ images or the renderer weights whichever one is prettiest.
 - No curves, no invented branches, no bloom.
 - Age reads late twenties to thirty.
 - Hair reads sandy honey in this light.
-- Then it goes to Breezey. Her eye is the last gate, and it is not a courtesy.
+- Then it goes to the approver. Her eye is the last gate, and it is not a courtesy.

@@ -12,4 +12,4 @@ See `routing_spec.md`.
 Reference material that belongs here and is not yet committed:
 - the TRON: Betrayal comic panels (white circuitry, the structure we kept)
 - the four-view reference sheet, front / back / left three-quarter / right three-quarter
-- Breezey's reference panels for the hub and ring nodes, found 11-29
+- the approver's reference panels for the hub and ring nodes, found 11-29

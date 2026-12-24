@@ -34,7 +34,7 @@ same mistake is not made twice.
 | [Astra — ceremonial outfit](https://i.ibb.co/mCSymR1G/Astra-s-reference-sheet-ceremonial-outfi.png) | The left hand is wrong. Hands are where a renderer invents; check them before anything else. |
 | [Aria — first render](https://i.ibb.co/twmxYwZx/Aria-reference-sheet-first-render-wings-.png) | Wings are off, same as Astra's first pass. |
 | [Aria — clean turnaround sheet](https://i.ibb.co/YBcNGxj2/file-00000000f2e881f79c1e18527bd1e759.png) | Nothing. This one passed. It is still not a Clu 2 reference. |
-| [Breezey — the human, lavender sweater](https://i.ibb.co/Xff44CxM/Breezey-my-persona-in-a-lavender-sweater.png) | Skin tone reads too red. The colour was read off a photograph taken under warm room bulbs. | Hair and skin colour are never read from a photo, and never corrected by eye alone. |
+| [the approver — the human, lavender sweater](https://i.ibb.co/Xff44CxM/the approver-my-persona-in-a-lavender-sweater.png) | Skin tone reads too red. The colour was read off a photograph taken under warm room bulbs. | Hair and skin colour are never read from a photo, and never corrected by eye alone. |
 
 ## Not character art at all
 

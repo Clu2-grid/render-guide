@@ -14,7 +14,7 @@ in its entry.
 
 ## Reference sheet (2026-12-17)
 
-Four-view sheet, passes QA as of 2026-12-17 after Breezey's paint-out of the stray brow
+Four-view sheet, passes QA as of 2026-12-17 after the approver's paint-out of the stray brow
 segment. Establishes hair, proportions, circuitry routing across four views and the two
 light states. **The file is not committed yet**; it needs her export and an explicit note
 line. Until then, the routing in `03_circuitry/routing_spec.md` is the authority and the

@@ -36,7 +36,7 @@ Where this file and a render disagree, this file and the portrait win.
 - **Brows:** straight, medium-thick, long, honey-brown one shade darker than the hair, no
   arch beyond a slight taper. **Height is contested** (see
   `04_rendering_instructions/facial_structure_lock.md`): the stills read low and close, the
-  approved portrait reads high with forehead space. Until Breezey's eye settles it, a
+  approved portrait reads high with forehead space. Until the approver's eye settles it, a
   reference render gets "brow per attached portrait," not a number.
 - **Nose:** straight bridge, medium length, straight profile with a faint bump at the
   mid-bridge, medium width, squared tip.
@@ -81,5 +81,5 @@ panels of the reference board stay barefoot, and the board prompt now states tha
 board outfit and the barefoot instruction are board conventions, void in any other render. The
 defect that forced the decision: the prompt had been carrying the anatomical outfit as the
 default dress and the costume as a single labelled panel, so a render made from it returned a
-generic charcoal man with no boots. Breezey caught it on 12-21 while the chin correction was
+generic charcoal man with no boots. the approver caught it on 12-21 while the chin correction was
 holding my attention.

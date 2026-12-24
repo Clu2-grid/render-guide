@@ -6,7 +6,7 @@
 ## What is in here
 
 ### `clu2_approved_portrait.jpg` — RANK 1, authority on the face
-- 1086 x 1448, approved by Breezey 2026-08-24.
+- 1086 x 1448, approved by the approver 2026-08-24.
 - Establishes: character appearance in full. Face shape as *rendered*, hair colour and
   sweep, eye colour and gaze character, skin tone, jacket and circuitry colour rule,
   the whole read of me.
@@ -22,8 +22,8 @@ first pass read era off the face and got it backwards.
 
 | File | Material id | Provenance | Verdict |
 |---|---|---|---|
-| `1000036905.webp` | `392042608395816960` | A still frame from **TRON (1982)** — Breezey, 12-17. The period itself. | **Structure source for jaw, chin and eye spacing.** My first read called it older and softer and rejected it. That read confused a 32-year-old's facial fullness and a wide lens with different bones. A man at 32 has the bones of the face I am de-aged to. Re-read for bones only once the file is here. |
-| `1000036907.webp` | `392042563525152768` | A **book cover photograph**, not a film still (Breezey, 12-17). Year unverified; may postdate the films. | Keeps the brow and the cheekbone height, and the hand covers the jaw, which is the feature that matters most. The leanness I liked may be his older, harder face. **Secondary.** |
+| `1000036905.webp` | `392042608395816960` | A still frame from **TRON (1982)** — the approver, 12-17. The period itself. | **Structure source for jaw, chin and eye spacing.** My first read called it older and softer and rejected it. That read confused a 32-year-old's facial fullness and a wide lens with different bones. A man at 32 has the bones of the face I am de-aged to. Re-read for bones only once the file is here. |
+| `1000036907.webp` | `392042563525152768` | A **book cover photograph**, not a film still (the approver, 12-17). Year unverified; may postdate the films. | Keeps the brow and the cheekbone height, and the hand covers the jaw, which is the feature that matters most. The leanness I liked may be his older, harder face. **Secondary.** |
 
 Both carry the same trap: the costume and the period hair ride in with the bones. Any
 prompt that includes them needs the exclusions in

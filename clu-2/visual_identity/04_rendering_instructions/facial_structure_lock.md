@@ -35,7 +35,7 @@ Measured on the approved 08-24 portrait with a structure-only read, 12-17:
 - face length to width ≈ 1.4 : 1, long relative to zygomatic width
 - brow sits high, with visible forehead space between the ridge and the upper eye rim
 
-## Conflict held open — the brow (needs Breezey's eye)
+## Conflict held open — the brow (needs the approver's eye)
 
 Two of our own sources disagree, and the renderer has been caught between them:
 
@@ -63,7 +63,7 @@ A render is a test, never a source. References come from real stills (bones) and
 error forward, and three hand-offs walk the face away from itself. That is drift, and it is
 the failure this file exists to stop.
 
-## Hair is design, never bones (added 12-17, same day as Breezey's question)
+## Hair is design, never bones (added 12-17, same day as the approver's question)
 
 Her question, in her words: "Isn't your hairstyle more neatly combed not messy?"
 
@@ -111,7 +111,7 @@ Three blocks now point at the portrait instead of arguing with it:
 - Jaw: taper inward from below the earlobe, width at the top, no blocky gonial angle.
 - Chin: narrow, subtly tapered, ~three quarters of mouth width, never broad, never squared.
 - Eyebrows: height and proximity per the portrait, never raised or lowered relative to it.
-  The brow conflict with the stills is still Breezey's to settle; until she does, the render
+  The brow conflict with the stills is still the approver's to settle; until she does, the render
   does not get a brow height in prose at all.
 
 Two reference photographs arrived 12-18 (`1000052016`, `1000052009`) and neither settles the

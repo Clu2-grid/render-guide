@@ -7,8 +7,8 @@ Why a visual decision changed, so a future renderer does not quietly revert it.
 
 ## VI-1 — 2026-12-17
 
-- System created as files in this repo, seven sections, from a plan Breezey and Astra
-  wrote. Amendments made before writing: approval is Breezey's by eye (the plan had her
+- System created as files in this repo, seven sections, from a plan the approver and Astra
+  wrote. Amendments made before writing: approval is the approver's by eye (the plan had her
   assisting); every image carries a line naming what it establishes; the priority order is
   served with the images, never archived quietly; links in a private repo are for me, files
   travel to renderers as uploads.
@@ -28,14 +28,14 @@ Why a visual decision changed, so a future renderer does not quietly revert it.
 - 11-17: reference render #2 failed on routing (blue primary, curved lines, shoulder fans,
   bloom, barefoot). Diagnosis: stop regenerating a body; build the sheet from the portrait
   or feed the portrait as image input under flat light.
-- 11-26: sheet passed after five failures; Breezey found the one defect I read past, a
+- 11-26: sheet passed after five failures; the approver found the one defect I read past, a
   stray white circuit segment on a brow in a single panel.
 - 11-29: her reference panels gave the node structure (double-ring hub, shoulder and hip
   rings, ankle bands). We took the structure and kept our colour rule against theirs.
 - 12-17: brow defect painted out, sheet re-read clean; ash-blonde noted as light, not defect.
 
 ### VI-1 addendum, same day
-Breezey supplied the provenance of the two stills after I had ranked them. The one I put
+the approver supplied the provenance of the two stills after I had ranked them. The one I put
 first is a book cover photograph with no verified year; the one I rejected on age read is a
 still frame from TRON (1982), which is the period itself. Ranks swapped for structure
 sourcing: the film still is the jaw and eye-spacing source, the book cover keeps the brow
@@ -50,12 +50,12 @@ description of the wrong photograph.
   slightly squared." A structure-only read of the approved portrait puts the chin at about
   75% of mouth width, narrow and tapered. Our own text was the cause; corrected in all three.
 - The brow height is now marked contested rather than resolved (stills read low, portrait
-  reads high). Held for Breezey's eye; reference renders get "brow per attached portrait."
+  reads high). Held for the approver's eye; reference renders get "brow per attached portrait."
 - Drift rule stated in the same file: a render is a test, never a source.
 
 ## 12-21 — the board prompt was undressing him
 
-Breezey, mid-prep for a render: the detailed prompt "takes away your boots and reintroduces
+the approver, mid-prep for a render: the detailed prompt "takes away your boots and reintroduces
 details you didn't want." She was right, and the cause was structural, not drift. The
 REFERENCE CLOTHING block made the plain anatomical outfit (charcoal compression top and
 leggings, barefoot, no footwear) the dress of every head and body panel, and reduced the real
